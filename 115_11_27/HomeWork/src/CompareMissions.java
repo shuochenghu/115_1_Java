@@ -18,6 +18,7 @@ public class CompareMissions {
         Mission heavyMission = new Mission(heavy);
         heavyMission.run(script);
         show("重型探測車", heavy, heavyMission, script.length);
+
     }
 
     // show：印出一台車的完整報表：標題、任務回放、指令次數、摘要、最終狀態與電量百分比。
